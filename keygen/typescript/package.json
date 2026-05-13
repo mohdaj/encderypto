@@ -1,0 +1,22 @@
+{
+  "name": "@Encderypto/keygen",
+  "version": "1.0.0",
+  "description": "CLI tool to generate RSA and EC key pairs",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "Encderypto-keygen": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node src/cli.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  },
+  "dependencies": {
+    "commander": "^12.0.0"
+  }
+}

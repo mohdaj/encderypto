@@ -1,0 +1,14 @@
+{
+  "name": "@Encderypto/full",
+  "version": "1.0.0",
+  "description": "Full asymmetric encryption library — encrypt, decrypt, sign, verify (RSA + EC)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  }
+}

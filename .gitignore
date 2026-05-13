@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+dist/
+target/
+__pycache__/
+*.egg-info/
+
+# Generated keys (never commit private keys)
+*.pem
+keys/
+
+# Build artifacts
+*.class
+*.jar
+*.pyc
+
+# Test artifacts
+tests/_testrun/
+tests/helpers/*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml

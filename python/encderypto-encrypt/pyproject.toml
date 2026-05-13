@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Encderypto-encrypt"
+version = "1.0.0"
+description = "Encrypt-only asymmetric library — encrypt and verify with public key (RSA + EC)"
+requires-python = ">=3.9"
+dependencies = ["cryptography>=42.0"]

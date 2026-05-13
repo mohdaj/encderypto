@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Encderypto-full"
+version = "1.0.0"
+description = "Full asymmetric encryption library — encrypt, decrypt, sign, verify (RSA + EC)"
+requires-python = ">=3.9"
+dependencies = ["cryptography>=42.0"]
